@@ -18,6 +18,7 @@ Use strokeRect() for a rectangle.
 Use arc() for a circle.
 Display the drawn shape on the canvas.
 PROGRAM
+~~~
 <!DOCTYPE html>
 <html>
 <head>
@@ -106,7 +107,7 @@ ctx.arc(200, 200, 90, 0.2 * Math.PI, 0.8 * Math.PI);
 ctx.strokeStyle = "red";
 ctx.lineWidth = 6;
 ctx.stroke();
-
+~~~
 
 ## OUTPUT
 <img width="1380" height="853" alt="image" src="https://github.com/user-attachments/assets/b158e3bb-c5a5-44b5-ac1c-8bc74b8a4c97" />
